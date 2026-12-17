@@ -60,6 +60,24 @@ const articles = [
       "What a management fee is based on, whether it counts toward a CAM cap, and how to check the fee on your statement.",
   },
   {
+    slug: "controllable-vs-non-controllable-cam",
+    title: "Controllable vs Non-Controllable CAM Expenses",
+    description:
+      "What the two categories usually mean, why the split decides what a CAM cap limits, and how to check each line on your statement.",
+  },
+  {
+    slug: "gross-up-clause-commercial-lease",
+    title: "Gross-Up Clauses in Commercial Leases",
+    description:
+      "How a gross-up restates variable expenses for occupancy, why it matters in base year leases, and what to check in the clause.",
+  },
+  {
+    slug: "base-year-and-expense-stop",
+    title: "Base Year and Expense Stop Leases",
+    description:
+      "How base year and expense stop leases bill tenants for increases, why a low base year raises every later bill, and what to check.",
+  },
+  {
     slug: "cam-reconciliation-guide",
     title: "CAM Reconciliation: What Tenants Need to Know",
     description:
