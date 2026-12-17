@@ -213,8 +213,8 @@ const walkSrc = (cb: (f: string, text: string) => void) => {
   })(path.join(APP, ".."));
 };
 
-test("there are 18 guides", () => {
-  assert.strictEqual(guideSlugs.length, 18);
+test("there are 21 guides", () => {
+  assert.strictEqual(guideSlugs.length, 21);
 });
 
 test("NNN five-year example: the figures on the page match the arithmetic", () => {
