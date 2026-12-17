@@ -4,7 +4,7 @@ import { CamCalculator } from "@/components/cam-calculator";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/cam-calculator" },
-  title: "CAM Reconciliation Calculator for Commercial Tenants | LeaseGuard",
+  title: "CAM Reconciliation Calculator for Tenants | LeaseGuard",
   description:
     "Free CAM reconciliation calculator. Enter the expense pool, your pro-rata share and payments to see the formula and balance, then compare with your statement.",
 };
