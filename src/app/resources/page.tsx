@@ -34,6 +34,12 @@ const tools = [
 
 const articles = [
   {
+    slug: "cam-reconciliation-template",
+    title: "CAM Reconciliation Template (Free Excel and PDF)",
+    description:
+      "A free spreadsheet that works out your share of the year's common area costs and compares it with the statement, with a filled-in example.",
+  },
+  {
     slug: "commercial-tenant-cam-audit-guide",
     href: "/commercial-tenant-cam-audit-guide",
     title: "The Commercial Tenant CAM Audit Guide",

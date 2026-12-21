@@ -24,7 +24,7 @@ export default function CamReconciliationGuide() {
     <ArticleLayout
       title="CAM Reconciliation: What Tenants Need to Know"
       publishedDate="March 13, 2026"
-      modifiedDate="October 29, 2026"
+      modifiedDate="December 21, 2026"
       readTime="9 min read"
       description="Understand the annual CAM reconciliation process, how year-end adjustments work, and where discrepancies commonly arise for commercial tenants."
     >
@@ -40,7 +40,7 @@ export default function CamReconciliationGuide() {
         One quick check on any statement is the percentage applied to your lease: <Link href="/resources/check-your-pro-rata-share" className="text-blue-600 hover:underline">how to check your pro-rata share</Link>.
       </p>
       <p>
-        A <Link href="/resources/cam-reconciliation-statement-example" className="text-blue-600 hover:underline">fictional CAM reconciliation statement example</Link> shows each section in practice, and <Link href="/resources/how-to-calculate-cam-charges" className="text-blue-600 hover:underline">how CAM charges are calculated</Link> explains the arithmetic behind the totals.
+        A <Link href="/resources/cam-reconciliation-statement-example" className="text-blue-600 hover:underline">fictional CAM reconciliation statement example</Link> shows each section in practice, and <Link href="/resources/how-to-calculate-cam-charges" className="text-blue-600 hover:underline">how CAM charges are calculated</Link> explains the arithmetic behind the totals. To check your own, use the free <Link href="/resources/cam-reconciliation-template" className="text-blue-600 hover:underline">CAM reconciliation template</Link>.
       </p>
       <p>
         Understanding how reconciliation works, and knowing where mistakes

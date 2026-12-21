@@ -27,6 +27,7 @@ export function toIsoDate(input: string): string | undefined {
 }
 
 const TOOLS = [
+  { href: "/resources/cam-reconciliation-template", title: "CAM reconciliation template", text: "Free Excel and PDF. Works out your share and compares it with the statement." },
   { href: "/cam-calculator", title: "CAM calculator", text: "Free. Check the arithmetic on your statement. No upload." },
   { href: "/resources/how-to-audit-cam-charges", title: "How to audit CAM charges", text: "Step-by-step review of a reconciliation statement." },
   { href: "/resources/dispute-cam-charges", title: "How to dispute CAM charges", text: "Organize evidence and raise questions with your landlord." },

@@ -120,6 +120,8 @@ test("every internal link points to an existing page", () => {
       const target = m[1].replace(/\/$/, "") || "/";
       if (target.startsWith("/api") || target.startsWith("/_next") || /\.(png|jpg|svg|ico|xml|txt)$/.test(target)) continue;
       if (/\/audit\/$/.test(m[1])) continue; // dynamic /audit/<id> built in code
+      // Downloads are files in public/, not pages: check the file itself.
+      if (target.startsWith("/downloads/")) { if (!fs.existsSync(path.join(srcRoot, "..", "public", target))) bad.push(`${path.relative(srcRoot, f)} -> ${target}`); continue; }
       if (!allRoutes.has(target) && !/^\/audit\//.test(target)) bad.push(`${path.relative(srcRoot, f)} -> ${target}`);
     }
   }
@@ -213,8 +215,8 @@ const walkSrc = (cb: (f: string, text: string) => void) => {
   })(path.join(APP, ".."));
 };
 
-test("there are 21 guides", () => {
-  assert.strictEqual(guideSlugs.length, 21);
+test("there are 22 guides", () => {
+  assert.strictEqual(guideSlugs.length, 22);
 });
 
 test("NNN five-year example: the figures on the page match the arithmetic", () => {

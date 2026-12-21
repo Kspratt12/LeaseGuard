@@ -120,6 +120,8 @@ export default function CamCalculatorPage() {
         <p className="mt-10 text-sm text-gray-500">
           Comparing a new space? Try the{" "}
           <Link href="/nnn-lease-calculator" className="text-blue-700 underline">triple net lease calculator</Link>.
+          Working in a spreadsheet? Download the free{" "}
+          <Link href="/resources/cam-reconciliation-template" className="text-blue-700 underline">CAM reconciliation template</Link>.
           Related guides:{" "}
           <Link href="/resources/how-to-calculate-cam-charges" className="text-blue-700 underline">how CAM charges are calculated</Link>,{" "}
           <Link href="/resources/how-to-audit-cam-charges" className="text-blue-700 underline">how to audit CAM charges</Link>,{" "}
