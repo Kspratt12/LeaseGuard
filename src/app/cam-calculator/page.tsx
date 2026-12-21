@@ -118,6 +118,8 @@ export default function CamCalculatorPage() {
         </section>
 
         <p className="mt-10 text-sm text-gray-500">
+          Comparing a new space? Try the{" "}
+          <Link href="/nnn-lease-calculator" className="text-blue-700 underline">triple net lease calculator</Link>.
           Related guides:{" "}
           <Link href="/resources/how-to-calculate-cam-charges" className="text-blue-700 underline">how CAM charges are calculated</Link>,{" "}
           <Link href="/resources/how-to-audit-cam-charges" className="text-blue-700 underline">how to audit CAM charges</Link>,{" "}

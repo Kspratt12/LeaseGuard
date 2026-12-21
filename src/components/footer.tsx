@@ -125,6 +125,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/nnn-lease-calculator"
+                  className="text-sm hover:text-white transition-colors"
+                >
+                  NNN Lease Calculator
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/commercial-tenant-cam-audit-guide"
                   className="text-sm hover:text-white transition-colors"
                 >

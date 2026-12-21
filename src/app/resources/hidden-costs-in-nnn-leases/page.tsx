@@ -44,6 +44,10 @@ export default function HiddenCostsInNnnLeases() {
         between landlord and tenant interests.
       </p>
       <p>
+        Comparing spaces? The <Link href="/nnn-lease-calculator" className="text-blue-600 hover:underline">NNN lease calculator</Link> adds
+        taxes, insurance and CAM to the base rent so you can see the full monthly cost.
+      </p>
+      <p>
         How fees and caps interact is covered in <Link href="/resources/management-fees-and-cam-caps" className="text-blue-600 hover:underline">management fees and CAM caps</Link>. For what each of the three nets covers, see <Link href="/resources/triple-net-lease-expenses" className="text-blue-600 hover:underline">triple net lease expenses explained</Link>.
       </p>
       <p>

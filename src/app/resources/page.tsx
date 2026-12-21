@@ -25,6 +25,11 @@ const tools = [
     title: "CAM Reconciliation Calculator",
     description: "Free and private. Enter your expenses, share and payments to see the formula and compare with your statement.",
   },
+  {
+    href: "/nnn-lease-calculator",
+    title: "Triple Net Lease Calculator",
+    description: "Free and private. Add taxes, insurance and CAM to the base rent to see the real monthly and yearly cost.",
+  },
 ];
 
 const articles = [

@@ -46,6 +46,7 @@ export default function TripleNetLeaseExpenses() {
       </p>
       <p>
         For the charges tenants most often overlook, see <Link href="/resources/hidden-costs-in-nnn-leases" className="text-blue-600 hover:underline">hidden costs in NNN (triple net) leases</Link>.
+        To turn a quoted rate into a monthly cost, use the <Link href="/nnn-lease-calculator" className="text-blue-600 hover:underline">triple net lease calculator</Link>.
       </p>
 
       <h2>The Three &quot;Nets&quot; in a Triple Net Lease</h2>
