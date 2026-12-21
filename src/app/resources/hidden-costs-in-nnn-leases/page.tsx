@@ -45,7 +45,8 @@ export default function HiddenCostsInNnnLeases() {
       </p>
       <p>
         Comparing spaces? The <Link href="/nnn-lease-calculator" className="text-blue-600 hover:underline">NNN lease calculator</Link> adds
-        taxes, insurance and CAM to the base rent so you can see the full monthly cost.
+        taxes, insurance and CAM to the base rent so you can see the full monthly cost. If the offers include free rent or an
+        allowance, compare them with the <Link href="/net-effective-rent-calculator" className="text-blue-600 hover:underline">net effective rent calculator</Link>.
       </p>
       <p>
         How fees and caps interact is covered in <Link href="/resources/management-fees-and-cam-caps" className="text-blue-600 hover:underline">management fees and CAM caps</Link>. For what each of the three nets covers, see <Link href="/resources/triple-net-lease-expenses" className="text-blue-600 hover:underline">triple net lease expenses explained</Link>.

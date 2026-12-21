@@ -30,6 +30,11 @@ const tools = [
     title: "Triple Net Lease Calculator",
     description: "Free and private. Add taxes, insurance and CAM to the base rent to see the real monthly and yearly cost.",
   },
+  {
+    href: "/net-effective-rent-calculator",
+    title: "Net Effective Rent Calculator",
+    description: "Free and private. Count free rent, allowances and yearly increases, and compare two lease offers.",
+  },
 ];
 
 const articles = [

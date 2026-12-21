@@ -133,6 +133,14 @@ export function Footer() {
               </li>
               <li>
                 <Link
+                  href="/net-effective-rent-calculator"
+                  className="text-sm hover:text-white transition-colors"
+                >
+                  Net Effective Rent Calculator
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/commercial-tenant-cam-audit-guide"
                   className="text-sm hover:text-white transition-colors"
                 >
