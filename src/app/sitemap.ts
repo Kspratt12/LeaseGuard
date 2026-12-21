@@ -16,6 +16,7 @@ const pages: { path: string; priority: number; changeFrequency: "weekly" | "mont
   { path: "/cam-calculator", priority: 0.9, changeFrequency: "monthly" },
   { path: "/cam-cap-calculator", priority: 0.8, changeFrequency: "monthly" },
   { path: "/nnn-lease-calculator", priority: 0.9, changeFrequency: "monthly" },
+  { path: "/net-effective-rent-calculator", priority: 0.9, changeFrequency: "monthly" },
   { path: "/sample-cam-audit-report", priority: 0.7, changeFrequency: "monthly" },
   { path: "/resources", priority: 0.7, changeFrequency: "weekly" },
   { path: "/resources/cam-charges-explained", priority: 0.7, changeFrequency: "monthly" },

@@ -136,6 +136,10 @@ export default function NnnLeaseCalculatorPage() {
             <li>Who pays for roof, structure and HVAC replacement?</li>
             <li>Does the lease let you review the landlord&apos;s records?</li>
           </ul>
+          <p className="mt-4 text-gray-600">
+            Were you offered free rent or an improvement allowance? The <Link href="/net-effective-rent-calculator" className={a}>net effective rent calculator</Link> shows
+            what the offer costs once those are counted.
+          </p>
         </section>
 
         <section className="mt-10 rounded-2xl border border-blue-100 bg-blue-50/60 p-5 sm:p-6">
