@@ -17,6 +17,20 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [{ source: "/resources/nnn-lease-hidden-costs", destination: "/resources/hidden-costs-in-nnn-leases", permanent: true }];
   },
+  async headers() {
+    return [
+      {
+        source: "/(.*)",
+        headers: [
+          // Sign-in and lease uploads happen here, so no other site may load these pages in a frame.
+          { key: "X-Frame-Options", value: "DENY" },
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(self), microphone=(), geolocation=()" },
+        ],
+      },
+    ];
+  },
 };
 
 export default nextConfig;
