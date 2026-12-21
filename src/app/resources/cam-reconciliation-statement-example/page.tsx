@@ -4,9 +4,9 @@ import { ArticleLayout } from "@/components/ArticleLayout";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/resources/cam-reconciliation-statement-example" },
-  title: "CAM Reconciliation Statement Example | LeaseGuard",
+  title: "CAM Reconciliation Example: Sample Statement | LeaseGuard",
   description:
-    "A fictional CAM reconciliation statement with line-by-line explanations of how to read and verify each section of your annual reconciliation.",
+    "A sample CAM reconciliation with fictional numbers: every expense line, the tenant share, the payments and the balance, and how to check each part.",
   keywords: [
     "CAM reconciliation statement example",
     "CAM reconciliation sample",
@@ -19,14 +19,31 @@ export const metadata: Metadata = {
   ],
 };
 
+/** Fictional numbers for a 60,000 sq ft center and a 3,000 sq ft tenant. */
+const EXPENSES: [string, number][] = [
+  ["Landscaping and grounds", 42000],
+  ["Parking lot maintenance", 28500],
+  ["Snow and ice removal", 15200],
+  ["Janitorial (common areas)", 36800],
+  ["Trash removal", 18400],
+  ["Security", 24000],
+  ["Common area utilities", 31600],
+  ["Repairs and maintenance", 22300],
+  ["Property management fee", 14600],
+  ["Insurance", 38000],
+  ["Property taxes", 92000],
+];
+const TOTAL = EXPENSES.reduce((sum, [, amount]) => sum + amount, 0);
+const money = (n: number) => "$" + n.toLocaleString("en-US");
+
 export default function CamReconciliationStatementExample() {
   return (
     <ArticleLayout
-      title="CAM Reconciliation Statement Example"
+      title="CAM Reconciliation Example: A Sample Statement, Line by Line"
       publishedDate="March 14, 2026"
-      modifiedDate="October 29, 2026"
+      modifiedDate="December 21, 2026"
       readTime="11 min read"
-      description="A fictional CAM reconciliation statement with line-by-line explanations of how to read and verify each section of your annual reconciliation."
+      description="A sample CAM reconciliation with fictional numbers: every expense line, the tenant share, the payments and the balance, and how to check each part."
     >
       <p>
         A{" "}
@@ -55,7 +72,7 @@ export default function CamReconciliationStatementExample() {
         where errors commonly hide.
       </p>
 
-      <h2>What a Typical Reconciliation Statement Includes</h2>
+      <h2>What a CAM Reconciliation Statement Includes</h2>
       <p>
         While formats vary by landlord and property management company, most
         reconciliation statements contain the same core sections:
@@ -69,7 +86,7 @@ export default function CamReconciliationStatementExample() {
         <li>Net amount due (or credit owed)</li>
       </ol>
 
-      <h2>Example: Line-by-Line Breakdown</h2>
+      <h2>Sample CAM Reconciliation, Line by Line</h2>
       <p>
         Below is a simplified example of what a reconciliation statement might
         look like for a tenant leasing 3,000 square feet in a 60,000-square-foot
@@ -90,23 +107,38 @@ export default function CamReconciliationStatementExample() {
         This section lists every expense category and the total amount spent on
         the entire property. A typical breakdown might include:
       </p>
-      <ul>
-        <li><strong>Landscaping and grounds:</strong> $42,000</li>
-        <li><strong>Parking lot maintenance:</strong> $28,500</li>
-        <li><strong>Snow and ice removal:</strong> $15,200</li>
-        <li><strong>Janitorial (common areas):</strong> $36,800</li>
-        <li><strong>Trash removal:</strong> $18,400</li>
-        <li><strong>Security:</strong> $24,000</li>
-        <li><strong>Common area utilities:</strong> $31,600</li>
-        <li><strong>Repairs and maintenance:</strong> $22,300</li>
-        <li><strong>Property management fee:</strong> $14,600</li>
-        <li><strong>Insurance:</strong> $38,000</li>
-        <li><strong>Property taxes:</strong> $92,000</li>
-      </ul>
+      <div className="mb-6 overflow-x-auto">
+        <table className="w-full border-collapse text-sm text-gray-700">
+          <thead>
+            <tr className="bg-gray-50 text-gray-900">
+              <th scope="col" className="border border-gray-200 px-3 py-2 text-left font-semibold">Expense</th>
+              <th scope="col" className="border border-gray-200 px-3 py-2 text-right font-semibold">Property total</th>
+              <th scope="col" className="border border-gray-200 px-3 py-2 text-right font-semibold">Tenant share (5%)</th>
+            </tr>
+          </thead>
+          <tbody>
+            {EXPENSES.map(([name, total]) => (
+              <tr key={name}>
+                <td className="border border-gray-200 px-3 py-2">{name}</td>
+                <td className="border border-gray-200 px-3 py-2 text-right tabular-nums">{money(total)}</td>
+                <td className="border border-gray-200 px-3 py-2 text-right tabular-nums">{money(total * 0.05)}</td>
+              </tr>
+            ))}
+            <tr className="bg-blue-50 font-semibold text-gray-900">
+              <td className="border border-gray-200 px-3 py-2">Total operating expenses</td>
+              <td className="border border-gray-200 px-3 py-2 text-right tabular-nums">{money(TOTAL)}</td>
+              <td className="border border-gray-200 px-3 py-2 text-right tabular-nums">{money(TOTAL * 0.05)}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
       <p>
-        <strong>Total property operating expenses: $363,400</strong>
+        To run the same layout with your own numbers, download the free{" "}
+        <Link href="/resources/cam-reconciliation-template" className="text-blue-600 hover:underline">
+          CAM reconciliation template for Excel
+        </Link>
+        .
       </p>
-
       <h3>Section 3: Your Proportionate Share</h3>
       <p>
         The statement applies your proportionate share percentage to each
